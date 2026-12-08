@@ -5,6 +5,7 @@ import { Navbar } from "../../components/Navbar"
 import { DatasetFavoriteButton } from "../../components/DatasetFavoriteButton"
 import { getBlitzContext } from "../../blitz-server"
 import db from "db"
+import { datasetCsvUrl } from "../../data/datasets"
 
 export const dynamic = "force-dynamic"
 
@@ -66,12 +67,16 @@ type Card = {
   rawColumns: string[]
 }
 
-function loadCard(bibtex: string): Card | null {
+function loadCard(bibtex: string): (Card & { dataRelease: string }) | null {
   const p = path.join(process.cwd(), "data", "model-cards", "_data.json")
   if (!fs.existsSync(p)) return null
   try {
-    const data = JSON.parse(fs.readFileSync(p, "utf8")) as { cards: Card[] }
-    return data.cards.find((c) => c.bibtex === bibtex) ?? null
+    const data = JSON.parse(fs.readFileSync(p, "utf8")) as {
+      dataRelease: string
+      cards: Card[]
+    }
+    const card = data.cards.find((c) => c.bibtex === bibtex)
+    return card ? { ...card, dataRelease: data.dataRelease } : null
   } catch {
     return null
   }
@@ -178,7 +183,7 @@ export default async function DatasetDetailPage({
             </a>
           )}
           <a
-            href={`https://github.com/SemanticPriming/semanticprimeR/releases/download/v0.0.1/${bibtex}.csv`}
+            href={datasetCsvUrl(bibtex, card.dataRelease)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn-outline btn-sm"

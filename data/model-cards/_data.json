@@ -1,5 +1,6 @@
 {
-  "syncedAt": "2026-07-02T04:59:55.277Z",
+  "syncedAt": "2026-12-08T14:58:57.450Z",
+  "dataRelease": "data-v1.8",
   "cards": [
     {
       "bibtex": "Liu2025",
@@ -78,7 +79,7 @@
         "doi": "10.3758/s13428-026-02963-9"
       },
       "language": "persian",
-      "nRows": 85716,
+      "nRows": 85714,
       "flags": [
         "arousal",
         "concrete",
@@ -99,6 +100,94 @@
         "arousal_mean_extrapolated",
         "dominance_mean_extrapolated",
         "concrete_mean_extrapolated"
+      ]
+    },
+    {
+      "bibtex": "AlvarezMosquera2026",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Pedro Álvarez-Mosquera, Alba Marín-Gutiérrez, Miguel Cuevas-Alonso, Alberto Iglesias Álvarez",
+        "year": 2026,
+        "title": "Psycholinguistic Norming of Galician Words (NORGAL)",
+        "journal": "Zenodo (dataset)",
+        "doi": "10.5281/zenodo.21224229"
+      },
+      "language": "galician",
+      "nRows": 1585,
+      "flags": [
+        "arousal",
+        "concrete",
+        "imagine",
+        "aoa",
+        "valence"
+      ],
+      "wordColumns": [
+        "word_galician"
+      ],
+      "rawColumns": [
+        "word_galician",
+        "translate_word_english",
+        "valence_mean",
+        "valence_sd",
+        "valence_n",
+        "arousal_mean",
+        "arousal_sd",
+        "arousal_n",
+        "concrete_mean",
+        "concrete_sd",
+        "concrete_n",
+        "imagine_mean",
+        "imagine_sd",
+        "imagine_n",
+        "aoa_mean",
+        "aoa_sd",
+        "aoa_n"
+      ]
+    },
+    {
+      "bibtex": "Grigoriev2026",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Andrei A. Grigoriev, Konstantin V. Sugonyaev, Svetlana A. Pashneva, Ekaterina A. Valueva, Nikolai A. Grigorev",
+        "year": 2026,
+        "title": "Subjective age of acquisition norms for 30,849 Russian words",
+        "journal": "Behavior Research Methods",
+        "doi": "10.3758/s13428-026-03138-2"
+      },
+      "language": "russian",
+      "nRows": 30849,
+      "flags": [
+        "aoa",
+        "concrete",
+        "familiar",
+        "freq",
+        "imagine",
+        "pos"
+      ],
+      "wordColumns": [
+        "word_russian"
+      ],
+      "rawColumns": [
+        "word_russian",
+        "pos",
+        "translate_word_english",
+        "n",
+        "valid_n",
+        "percent_known",
+        "aoa_mean",
+        "aoa_sd",
+        "frequency",
+        "frequency_zipf",
+        "concrete_mean_grigoriev2022",
+        "concrete_soloviev2022_1000",
+        "concrete_mean_soloviev2022_500",
+        "imagine_mean_grigoriev2009",
+        "imagine_mean_tsaparina2011",
+        "imagine_mean_pashneva2014",
+        "imagine_mean_akinina2014",
+        "familiar_mean_tsaparina2011",
+        "familiar_mean_grigoriev2010",
+        "familiar_mean_pashneva2014"
       ]
     },
     {
@@ -304,7 +393,7 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-025-02675-6"
       },
-      "language": "",
+      "language": "english",
       "nRows": 2938,
       "flags": [
         "arousal",
@@ -312,9 +401,11 @@
         "imagine",
         "valence"
       ],
-      "wordColumns": [],
+      "wordColumns": [
+        "word_english"
+      ],
       "rawColumns": [
-        "item",
+        "word_english",
         "arousal_mean",
         "arousal_sd",
         "arousal_n",
@@ -526,7 +617,7 @@
         "journal": "Applied Psycholinguistics",
         "doi": "10.1017/s0142716425100179"
       },
-      "language": "hebrew_modal_l1, english_modal_l1, modal_l2, english_modal_l2, modal_spelling_variations_l2",
+      "language": "hebrew_modal_l1, modal_l2, modal_spelling_variations_l2",
       "nRows": 323,
       "flags": [
         "accuracy",
@@ -541,16 +632,14 @@
       ],
       "wordColumns": [
         "word_hebrew_modal_l1",
-        "word_english_modal_l1",
         "word_modal_l2",
-        "word_english_modal_l2",
         "word_modal_spelling_variations_l2"
       ],
       "rawColumns": [
         "order",
         "item_id",
         "word_hebrew_modal_l1",
-        "word_english_modal_l1",
+        "translate_word_english_modal_l1",
         "name_agreement_hebrew_l1",
         "visual_complexity_hebrew_l1",
         "familiar_mean_hebrew_l1",
@@ -558,15 +647,15 @@
         "response_n_hebrew_l1",
         "other_responses_hebrew_l1",
         "word_modal_l2",
-        "word_english_modal_l2",
+        "translate_word_english_modal_l2",
         "word_modal_spelling_variations_l2",
         "modal_response_match_l1_proportion_l2",
-        "name_agreement_english_l2",
-        "visual_complexity_english_l2",
-        "familiar_mean_english_l2",
-        "typicality_mean_english_l2",
-        "response_n_english_l2",
-        "other_responses_english_l2",
+        "name_agreement_hebrew_l2",
+        "visual_complexity_hebrew_l2",
+        "familiar_mean_hebrew_l2",
+        "typicality_mean_hebrew_l2",
+        "response_n_hebrew_l2",
+        "other_responses_hebrew_l2",
         "appeared_in_naming_task",
         "accuracy_mean_hebrew_l1",
         "accuracy_sd_hebrew_l1",
@@ -574,12 +663,12 @@
         "rt_mean_hebrew_l1",
         "rt_sd_hebrew_l1",
         "rt_n_hebrew_l1",
-        "accuracy_mean_english_l2",
-        "accuracy_sd_english_l2",
-        "accuracy_n_english_l2",
-        "rt_mean_english_l2",
-        "rt_sd_english_l2",
-        "rt_n_english_l2",
+        "accuracy_mean_hebrew_l2",
+        "accuracy_sd_hebrew_l2",
+        "accuracy_n_hebrew_l2",
+        "rt_mean_hebrew_l2",
+        "rt_sd_hebrew_l2",
+        "rt_n_hebrew_l2",
         "syllables",
         "frequency_per_million",
         "is_two_words",
@@ -653,6 +742,164 @@
       ]
     },
     {
+      "bibtex": "Popovic2026_pseudowords",
+      "parentBibtex": "Popovic2026_words",
+      "citation": {
+        "author": "Milica Popović Stijačić, Dušica Filipović Đurđević",
+        "year": 2025,
+        "title": "Perceptual Strength, Concreteness, Imagibility, Context Availability, Age of Acquisition, Familiarity, Emotional valence, and Arousal Ratings for 2100 Serbian Nouns and their Effect on Visual Lexical Decision Latencies",
+        "journal": "PsychArchives (preprint, not peer-reviewed)",
+        "doi": "10.23668/psycharchives.21378"
+      },
+      "language": "pseudoword",
+      "nRows": 4200,
+      "flags": [
+        "accuracy",
+        "rt"
+      ],
+      "wordColumns": [
+        "word_pseudoword"
+      ],
+      "rawColumns": [
+        "word_pseudoword",
+        "accuracy_mean",
+        "accuracy_n",
+        "rt_mean",
+        "rt_n"
+      ]
+    },
+    {
+      "bibtex": "Popovic2026_words",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Milica Popović Stijačić, Dušica Filipović Đurđević",
+        "year": 2025,
+        "title": "Perceptual Strength, Concreteness, Imagibility, Context Availability, Age of Acquisition, Familiarity, Emotional valence, and Arousal Ratings for 2100 Serbian Nouns and their Effect on Visual Lexical Decision Latencies",
+        "journal": "PsychArchives (preprint, not peer-reviewed)",
+        "doi": "10.23668/psycharchives.21378"
+      },
+      "language": "serbian",
+      "nRows": 2100,
+      "flags": [
+        "accuracy",
+        "aoa",
+        "arousal",
+        "concrete",
+        "context",
+        "familiar",
+        "freq",
+        "imagine",
+        "letters",
+        "modality",
+        "rt",
+        "sensory",
+        "valence",
+        "visualcomp"
+      ],
+      "wordColumns": [
+        "word_serbian"
+      ],
+      "rawColumns": [
+        "list_order",
+        "translate_word_english",
+        "word_serbian",
+        "frequency_per_million",
+        "frequency_log",
+        "length",
+        "imagine_mean",
+        "context_availability_mean",
+        "valence_mean",
+        "familiar_mean",
+        "concrete_mean",
+        "concrete_category",
+        "concrete_category_three",
+        "arousal_mean",
+        "aoa_mean",
+        "visual_strength_mean_possible",
+        "auditory_strength_mean_possible",
+        "gustatory_strength_mean_possible",
+        "olfactory_strength_mean_possible",
+        "tactile_strength_mean_possible",
+        "dominant_modality_possible",
+        "dominant_modality_numeric_possible",
+        "visual_category_possible",
+        "auditory_category_possible",
+        "gustatory_category_possible",
+        "olfactory_category_possible",
+        "tactile_category_possible",
+        "number_of_modalities_possible",
+        "visual_exclusivity_proportion_possible",
+        "auditory_exclusivity_proportion_possible",
+        "gustatory_exclusivity_proportion_possible",
+        "olfactory_exclusivity_proportion_possible",
+        "tactile_exclusivity_proportion_possible",
+        "visual_exclusivity_percent_possible",
+        "auditory_exclusivity_percent_possible",
+        "gustatory_exclusivity_percent_possible",
+        "olfactory_exclusivity_percent_possible",
+        "tactile_exclusivity_percent_possible",
+        "entropy_2_possible",
+        "entropy_4_possible",
+        "modality_exclusivity_proportion_possible",
+        "modality_exclusivity_possible",
+        "perceptual_strength_sum_possible",
+        "perceptual_strength_max_possible",
+        "vector_length_possible",
+        "minkowski_3_possible",
+        "minkowski_4_possible",
+        "minkowski_5_possible",
+        "minkowski_6_possible",
+        "minkowski_7_possible",
+        "minkowski_8_possible",
+        "minkowski_9_possible",
+        "minkowski_10_possible",
+        "modality_rating_mean_possible",
+        "visual_strength_mean_real",
+        "auditory_strength_mean_real",
+        "gustatory_strength_mean_real",
+        "olfactory_strength_mean_real",
+        "tactile_strength_mean_real",
+        "dominant_modality_real",
+        "dominant_modality_numeric_real",
+        "visual_category_real",
+        "auditory_category_real",
+        "gustatory_category_real",
+        "olfactory_category_real",
+        "tactile_category_real",
+        "number_of_modalities_real",
+        "visual_exclusivity_proportion_real",
+        "auditory_exclusivity_proportion_real",
+        "gustatory_exclusivity_proportion_real",
+        "olfactory_exclusivity_proportion_real",
+        "tactile_exclusivity_proportion_real",
+        "visual_exclusivity_percent_real",
+        "auditory_exclusivity_percent_real",
+        "gustatory_exclusivity_percent_real",
+        "olfactory_exclusivity_percent_real",
+        "tactile_exclusivity_percent_real",
+        "entropy_2_real",
+        "entropy_4_real",
+        "modality_exclusivity_proportion_real",
+        "modality_exclusivity_real",
+        "perceptual_strength_sum_real",
+        "modality_rating_mean_real",
+        "perceptual_strength_max_real",
+        "vector_length_real",
+        "minkowski_3_real",
+        "minkowski_4_real",
+        "minkowski_5_real",
+        "minkowski_6_real",
+        "minkowski_7_real",
+        "minkowski_8_real",
+        "minkowski_9_real",
+        "minkowski_10_real",
+        "accuracy_mean",
+        "accuracy_n",
+        "rt_mean",
+        "rt_n"
+      ]
+    },
+    {
       "bibtex": "Borsa2025",
       "parentBibtex": null,
       "citation": {
@@ -712,6 +959,67 @@
       ]
     },
     {
+      "bibtex": "Preininger2025",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Marián Preininger, Jason Brand, Adam Kříž, Michaela Ceháková",
+        "year": 2025,
+        "title": "SocioLex-CZ: Normative estimates for socio-semantic dimensions of meaning for 2,999 words and 1,000 images",
+        "journal": "Behavior Research Methods",
+        "doi": "10.3758/s13428-025-02907-9"
+      },
+      "language": "czech",
+      "nRows": 2999,
+      "flags": [
+        "valence",
+        "pos"
+      ],
+      "wordColumns": [
+        "word_czech"
+      ],
+      "rawColumns": [
+        "word_czech",
+        "translate_word_english",
+        "pos",
+        "grammatical_gender_czech",
+        "animacy",
+        "item_id",
+        "gender_mean",
+        "gender_sd",
+        "gender_n",
+        "gender_latent_mean",
+        "gender_entropy",
+        "location_mean",
+        "location_sd",
+        "location_n",
+        "location_latent_mean",
+        "location_entropy",
+        "political_mean",
+        "political_sd",
+        "political_n",
+        "political_latent_mean",
+        "political_entropy",
+        "valence_mean",
+        "valence_sd",
+        "valence_n",
+        "valence_latent_mean",
+        "valence_entropy",
+        "age_pc1",
+        "age_pc2",
+        "age_pc3",
+        "n_known_age",
+        "age_mode",
+        "prop_mode",
+        "age_prop_0_6",
+        "age_prop_7_17",
+        "age_prop_18_30",
+        "age_prop_31_50",
+        "age_prop_51_65",
+        "age_prop_66_80",
+        "age_prop_81plus"
+      ]
+    },
+    {
       "bibtex": "Granja2025",
       "parentBibtex": null,
       "citation": {
@@ -722,7 +1030,7 @@
         "doi": "10.3389/fpsyg.2025.1551000"
       },
       "language": "galician, galician_form",
-      "nRows": 999,
+      "nRows": 500,
       "flags": [
         "familiar",
         "nameagree",
@@ -1021,7 +1329,7 @@
       ],
       "rawColumns": [
         "word_italian",
-        "translation_word_english",
+        "translate_word_english",
         "category",
         "concrete_mean",
         "concrete_sd",
@@ -1326,7 +1634,7 @@
         "anger_mean",
         "fear_mean",
         "sadness_mean",
-        "disgust",
+        "disgust_mean",
         "surprise_mean",
         "dominant_emotion",
         "n_arousal",
@@ -1792,7 +2100,7 @@
         "doi": "10.3389/fpsyg.2021.585666"
       },
       "language": "chinese_simplified",
-      "nRows": 2062,
+      "nRows": 2061,
       "flags": [
         "arousal",
         "complex",
@@ -1983,7 +2291,7 @@
         "letters",
         "frequency_subtlex",
         "frequency_subtlex_zipf",
-        "valence_rating_subtlex",
+        "valence_mean_subtlex",
         "cont_total_np1_responses",
         "cont_total_np2_responses",
         "cont_other_responses",
@@ -2221,6 +2529,33 @@
       ]
     },
     {
+      "bibtex": "SelviBalo2020",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Semra Selvi Balo, İlknur Maviş, Aylin Müge Tunçer",
+        "year": 2020,
+        "title": "586 Türkçe Sözcüğün İmgelenebilirlik, Tanıdıklık ve Öznel Edinim Yaşı Norm Değerleri (Imageability, Familiarity and Subjective Age of Acquisition Norms of 586 Turkish Words)",
+        "journal": "Dil, Konuşma ve Yutma Araştırmaları Dergisi (Journal of Language, Speech and Swallowing Research)",
+        "doi": null
+      },
+      "language": "turkish",
+      "nRows": 586,
+      "flags": [
+        "imagine",
+        "familiar",
+        "aoa"
+      ],
+      "wordColumns": [
+        "word_turkish"
+      ],
+      "rawColumns": [
+        "word_turkish",
+        "imagine_mean",
+        "familiar_mean",
+        "aoa_mean"
+      ]
+    },
+    {
       "bibtex": "Wang2020_en",
       "parentBibtex": "Wang2020",
       "citation": {
@@ -2380,7 +2715,7 @@
         "duration_z",
         "frequency_count",
         "frequency_context",
-        "aoa",
+        "aoa_mean",
         "n_meanings",
         "imagine_z",
         "concrete_z",
@@ -2724,6 +3059,40 @@
       ]
     },
     {
+      "bibtex": "Luniewska2019_ar",
+      "parentBibtex": "Luniewska2019",
+      "citation": {
+        "author": "Magdalena Łuniewska, Zofia Wodniecka, Carol A. Miller, Filip Smolík, Morna Butcher, Vasiliki Chondrogianni, et al.",
+        "year": 2019,
+        "title": "Age of acquisition of 299 words in seven languages: American English, Czech, Gaelic, Lebanese Arabic, Malay, Persian and Western Armenian",
+        "journal": "PLOS ONE",
+        "doi": "10.1371/journal.pone.0220611"
+      },
+      "language": "arabic",
+      "nRows": 259,
+      "flags": [
+        "aoa",
+        "freq",
+        "letters",
+        "phonemes",
+        "pos"
+      ],
+      "wordColumns": [
+        "word_arabic"
+      ],
+      "rawColumns": [
+        "translate_word_english",
+        "pos",
+        "aoa_mean",
+        "word_arabic",
+        "language",
+        "phonemes",
+        "length",
+        "compound_word",
+        "frequency"
+      ]
+    },
+    {
       "bibtex": "Luniewska2019_cs",
       "parentBibtex": "Luniewska2019",
       "citation": {
@@ -3054,6 +3423,44 @@
       ]
     },
     {
+      "bibtex": "Montefinese2019",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Maria Montefinese, David Vinson, Gabriella Vigliocco, Ettore Ambrosini",
+        "year": 2019,
+        "title": "Italian Age of Acquisition Norms for a Large Set of Words (ItAoA)",
+        "journal": "Frontiers in Psychology",
+        "doi": "10.3389/fpsyg.2019.00278"
+      },
+      "language": "italian",
+      "nRows": 1957,
+      "flags": [
+        "aoa",
+        "freq",
+        "letters",
+        "orthon",
+        "pos"
+      ],
+      "wordColumns": [
+        "word_italian"
+      ],
+      "rawColumns": [
+        "word_italian",
+        "translate_english_word",
+        "pos",
+        "aoa_mean",
+        "aoa_sd",
+        "length",
+        "frequency_larepubblica",
+        "frequency_itwac",
+        "frequency_subtlex",
+        "orthographic_neighbors",
+        "frequency_mean_orthographic_neighbors",
+        "frequency_maximum_orthographic_neighbors",
+        "old20_subtlex"
+      ]
+    },
+    {
       "bibtex": "Navarrete2019",
       "parentBibtex": null,
       "citation": {
@@ -3128,7 +3535,7 @@
         "word_chinese_traditional",
         "word_chinese_simplified",
         "word_pinyin",
-        "translation_word_english",
+        "translate_word_english",
         "gustatory_mean",
         "visual_strength_mean",
         "auditory_mean",
@@ -3166,44 +3573,6 @@
         "number_of_raters",
         "rt_mean",
         "rt_sd"
-      ]
-    },
-    {
-      "bibtex": "Montefinese2019",
-      "parentBibtex": null,
-      "citation": {
-        "author": "Maria Montefinese",
-        "year": 2019,
-        "title": "Semantic representation of abstract and concrete words: a minireview of neural evidence",
-        "journal": "Journal of Neurophysiology",
-        "doi": "10.1152/jn.00065.2019"
-      },
-      "language": "italian",
-      "nRows": 1957,
-      "flags": [
-        "aoa",
-        "freq",
-        "letters",
-        "orthon",
-        "pos"
-      ],
-      "wordColumns": [
-        "word_italian"
-      ],
-      "rawColumns": [
-        "word_italian",
-        "translate_english_word",
-        "pos",
-        "aoa_mean",
-        "aoa_sd",
-        "length",
-        "frequency_larepubblica",
-        "frequency_itwac",
-        "frequency_subtlex",
-        "orthographic_neighbors",
-        "frequency_mean_orthographic_neighbors",
-        "frequency_maximum_orthographic_neighbors",
-        "old20_subtlex"
       ]
     },
     {
@@ -3381,15 +3750,15 @@
         "word_japanese",
         "reading_kana",
         "reading_reverse",
-        "familiar_know",
-        "familiar_writing",
-        "familiar_read",
-        "familiar_speak",
-        "familiar_listen",
-        "familiar_production",
-        "familiar_reception",
-        "familiar_written",
-        "familiar_spoken",
+        "familiar_mean_know",
+        "familiar_mean_writing",
+        "familiar_mean_read",
+        "familiar_mean_speak",
+        "familiar_mean_listen",
+        "familiar_mean_production",
+        "familiar_mean_reception",
+        "familiar_mean_written",
+        "familiar_mean_spoken",
         "bias_production_vs_reception",
         "bias_written_vs_spoken"
       ]
@@ -3480,7 +3849,7 @@
         "doi": "10.3758/s13428-017-0890-x"
       },
       "language": "dutch",
-      "nRows": 716,
+      "nRows": 672,
       "flags": [
         "arousal",
         "category",
@@ -3496,7 +3865,7 @@
       ],
       "rawColumns": [
         "word_dutch",
-        "translation_word_english",
+        "translate_word_english",
         "arousal_mean",
         "arousal_sd",
         "valence_mean",
@@ -3731,7 +4100,7 @@
       ],
       "rawColumns": [
         "word_spanish",
-        "translte_word_english",
+        "translate_word_english",
         "color_mean",
         "color_sd",
         "motion_mean",
@@ -3830,7 +4199,7 @@
       "rawColumns": [
         "word_russian",
         "transliteration",
-        "translation_word_english",
+        "translate_word_english",
         "category",
         "abstractness_category",
         "length",
@@ -4101,7 +4470,7 @@
         "doi": "10.3758/s13428-017-0975-6"
       },
       "language": "english",
-      "nRows": 1543,
+      "nRows": 1541,
       "flags": [
         "emotion",
         "valence"
@@ -4130,7 +4499,7 @@
         "doi": "10.1371/journal.pone.0199658"
       },
       "language": "italian",
-      "nRows": 4404,
+      "nRows": 512,
       "flags": [
         "aoa",
         "arousal",
@@ -5047,7 +5416,7 @@
       ]
     },
     {
-      "bibtex": "Torrance2018_sr",
+      "bibtex": "Torrance2018_sv",
       "parentBibtex": "Torrance2018",
       "citation": {
         "author": "Mark Torrance, Guido Nottbusch, Rui A. Alves, Barbara Arfé, Lucile Chanquoy, Evgeny Chukharev-Hudilainen, et al.",
@@ -5056,7 +5425,7 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-017-0902-x"
       },
-      "language": "serbian",
+      "language": "swedish",
       "nRows": 260,
       "flags": [
         "complex",
@@ -5066,11 +5435,11 @@
         "rt"
       ],
       "wordColumns": [
-        "word_serbian"
+        "word_swedish"
       ],
       "rawColumns": [
         "image_number",
-        "word_serbian",
+        "word_swedish",
         "mc_response_percent_correct",
         "mc_name_percent_correct",
         "name_agreement_h",
@@ -5404,7 +5773,7 @@
         "doi": "10.3758/s13428-016-0834-x"
       },
       "language": "spanish",
-      "nRows": 272,
+      "nRows": 269,
       "flags": [
         "arousal",
         "familiar",
@@ -5490,7 +5859,7 @@
         "doi": "10.3758/s13428-016-0811-4"
       },
       "language": "english",
-      "nRows": 43998,
+      "nRows": 43991,
       "flags": [
         "aoa",
         "meaning"
@@ -5563,7 +5932,7 @@
         "doi": "10.3758/s13428-016-0720-6"
       },
       "language": "english",
-      "nRows": 10049,
+      "nRows": 10024,
       "flags": [
         "accuracy",
         "concrete",
@@ -5756,7 +6125,7 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-016-0767-4"
       },
-      "language": "spanish",
+      "language": "portuguese",
       "nRows": 3800,
       "flags": [
         "concrete",
@@ -5768,10 +6137,10 @@
         "syllables"
       ],
       "wordColumns": [
-        "word_spanish"
+        "word_portuguese"
       ],
       "rawColumns": [
-        "word_spanish",
+        "word_portuguese",
         "translate_word_english",
         "imagine_mean",
         "imagine_sd",
@@ -5949,6 +6318,160 @@
       ]
     },
     {
+      "bibtex": "Imbir2016",
+      "parentBibtex": "Imbir2015",
+      "citation": {
+        "author": "Kamil K. Imbir",
+        "year": 2016,
+        "title": "Affective Norms for 4900 Polish Words Reload (ANPW_R): Assessments for Valence, Arousal, Dominance, Origin, Significance, Concreteness, Imageability and, Age of Acquisition",
+        "journal": "Frontiers in Psychology",
+        "doi": "10.3389/fpsyg.2016.01081"
+      },
+      "language": "polish",
+      "nRows": 4905,
+      "flags": [
+        "valence",
+        "arousal",
+        "concrete",
+        "imagine",
+        "aoa",
+        "freq",
+        "letters",
+        "pos"
+      ],
+      "wordColumns": [
+        "word_polish"
+      ],
+      "rawColumns": [
+        "word_polish",
+        "translate_word_english",
+        "pos",
+        "length",
+        "frequency_subtlex_pl",
+        "frequency_kazojc2011",
+        "valence_n",
+        "valence_minimum",
+        "valence_maximum",
+        "valence_mean",
+        "valence_sd",
+        "arousal_n",
+        "arousal_minimum",
+        "arousal_maximum",
+        "arousal_mean",
+        "arousal_sd",
+        "dominance_n",
+        "dominance_minimum",
+        "dominance_maximum",
+        "dominance_mean",
+        "dominance_sd",
+        "origin_n",
+        "origin_minimum",
+        "origin_maximum",
+        "origin_mean",
+        "origin_sd",
+        "significance_n",
+        "significance_minimum",
+        "significance_maximum",
+        "significance_mean",
+        "significance_sd",
+        "concrete_n",
+        "concrete_minimum",
+        "concrete_maximum",
+        "concrete_mean",
+        "concrete_sd",
+        "imagine_n",
+        "imagine_minimum",
+        "imagine_maximum",
+        "imagine_mean",
+        "imagine_sd",
+        "aoa_n",
+        "aoa_minimum",
+        "aoa_maximum",
+        "aoa_mean",
+        "aoa_sd",
+        "valence_n_female",
+        "valence_minimum_female",
+        "valence_maximum_female",
+        "valence_mean_female",
+        "valence_sd_female",
+        "arousal_n_female",
+        "arousal_minimum_female",
+        "arousal_maximum_female",
+        "arousal_mean_female",
+        "arousal_sd_female",
+        "dominance_n_female",
+        "dominance_minimum_female",
+        "dominance_maximum_female",
+        "dominance_mean_female",
+        "dominance_sd_female",
+        "origin_n_female",
+        "origin_minimum_female",
+        "origin_maximum_female",
+        "origin_mean_female",
+        "origin_sd_female",
+        "significance_n_female",
+        "significance_minimum_female",
+        "significance_maximum_female",
+        "significance_mean_female",
+        "significance_sd_female",
+        "concrete_n_female",
+        "concrete_minimum_female",
+        "concrete_maximum_female",
+        "concrete_mean_female",
+        "concrete_sd_female",
+        "imagine_n_female",
+        "imagine_minimum_female",
+        "imagine_maximum_female",
+        "imagine_mean_female",
+        "imagine_sd_female",
+        "aoa_n_female",
+        "aoa_minimum_female",
+        "aoa_maximum_female",
+        "aoa_mean_female",
+        "aoa_sd_female",
+        "valence_n_male",
+        "valence_minimum_male",
+        "valence_maximum_male",
+        "valence_mean_male",
+        "valence_sd_male",
+        "arousal_n_male",
+        "arousal_minimum_male",
+        "arousal_maximum_male",
+        "arousal_mean_male",
+        "arousal_sd_male",
+        "dominance_n_male",
+        "dominance_minimum_male",
+        "dominance_maximum_male",
+        "dominance_mean_male",
+        "dominance_sd_male",
+        "origin_n_male",
+        "origin_minimum_male",
+        "origin_maximum_male",
+        "origin_mean_male",
+        "origin_sd_male",
+        "significance_n_male",
+        "significance_minimum_male",
+        "significance_maximum_male",
+        "significance_mean_male",
+        "significance_sd_male",
+        "concrete_n_male",
+        "concrete_minimum_male",
+        "concrete_maximum_male",
+        "concrete_mean_male",
+        "concrete_sd_male",
+        "imagine_n_male",
+        "imagine_minimum_male",
+        "imagine_maximum_male",
+        "imagine_mean_male",
+        "imagine_sd_male",
+        "aoa_n_male",
+        "aoa_minimum_male",
+        "aoa_maximum_male",
+        "aoa_mean_male",
+        "aoa_sd_male"
+      ]
+    },
+    {
       "bibtex": "Hinojosa2016a",
       "parentBibtex": null,
       "citation": {
@@ -6018,6 +6541,9 @@
       "rawColumns": [
         "base_word",
         "word_english",
+        "relatedness",
+        "item_type",
+        "pair_id",
         "aoa_mean",
         "imagine_mean",
         "frequency",
@@ -6041,7 +6567,7 @@
         "doi": "10.3758/s13428-015-0579-y"
       },
       "language": "spanish",
-      "nRows": 844,
+      "nRows": 1028,
       "flags": [
         "aoa",
         "freq",
@@ -6060,6 +6586,9 @@
         "base_word",
         "word_spanish",
         "translate_word_english",
+        "relatedness",
+        "item_type",
+        "pair_id",
         "aoa_mean",
         "imagine_mean",
         "frequency",
@@ -6090,6 +6619,7 @@
         "emotion",
         "familiar",
         "freq",
+        "imagine",
         "letters",
         "meaning",
         "syllables",
@@ -6111,14 +6641,14 @@
         "adjective",
         "valence_mean_noun",
         "arousal_mean_noun",
-        "imagery_mean_noun",
+        "imagine_mean_noun",
         "concrete_mean_noun",
         "meaningfulness_mean_noun",
         "familiar_mean_noun",
         "emotionality_mean_noun",
         "valence_mean_adj",
         "arousal_mean_adj",
-        "imagery_mean_adj",
+        "imagine_mean_adj",
         "concrete_mean_adj",
         "meaningfulness_mean_adj",
         "familiar_mean_adj",
@@ -6228,9 +6758,10 @@
         "doi": "10.3758/s13428-015-0636-6"
       },
       "language": "english, afrikaans, catalan, danish, dutch, finnish, german, greek, hebrew, hungarian, icelandic, irish, isixhosa, italian, lithuanian, luxembourgish, maltese, polish, russian, south_african_english, serbian, slovak, spanish, swedish, turkish",
-      "nRows": 250,
+      "nRows": 299,
       "flags": [
-        "aoa"
+        "aoa",
+        "context"
       ],
       "wordColumns": [
         "word_english",
@@ -6241,7 +6772,6 @@
         "word_finnish",
         "word_german",
         "word_greek",
-        "word_hebrew",
         "word_hungarian",
         "word_icelandic",
         "word_irish",
@@ -6277,7 +6807,7 @@
         "aoa_mean_greek",
         "word_greek",
         "aoa_mean_hebrew",
-        "word_hebrew",
+        "word_hebrew_romanized",
         "aoa_mean_hungarian",
         "word_hungarian",
         "aoa_mean_icelandic",
@@ -6309,7 +6839,9 @@
         "aoa_mean_swedish",
         "word_swedish",
         "aoa_mean_turkish",
-        "word_turkish"
+        "word_turkish",
+        "context_english",
+        "context_afrikaans"
       ]
     },
     {
@@ -6485,8 +7017,8 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-015-0581-4"
       },
-      "language": "idiom_german, idiom_english",
-      "nRows": 621,
+      "language": "idiom_german",
+      "nRows": 619,
       "flags": [
         "ambiguity",
         "arousal",
@@ -6498,12 +7030,11 @@
         "valence"
       ],
       "wordColumns": [
-        "word_idiom_german",
-        "word_idiom_english"
+        "word_idiom_german"
       ],
       "rawColumns": [
         "word_idiom_german",
-        "word_idiom_english",
+        "translate_word_idiom_english",
         "meaning_english",
         "ambiguity_type",
         "valence_mean",
@@ -6536,7 +7067,7 @@
         "doi": "10.3758/s13428-014-0523-6"
       },
       "language": "english",
-      "nRows": 631,
+      "nRows": 629,
       "flags": [
         "aoa",
         "familiar",
@@ -6874,7 +7405,7 @@
         "doi": "10.3758/s13428-014-0466-y"
       },
       "language": "english_acronym",
-      "nRows": 321,
+      "nRows": 319,
       "flags": [
         "aoa",
         "freq",
@@ -6926,16 +7457,18 @@
         "valence"
       ],
       "wordColumns": [
-        "word_norwegian"
+        "word_norwegian",
+        "word_norwegian_with_article"
       ],
       "rawColumns": [
         "word_norwegian",
+        "word_norwegian_with_article",
         "translate_word_english",
         "pos",
         "imagine_category",
         "imagine_mean",
         "aoa_subjective_category",
-        "aoa_subjective_mean",
+        "aoa_mean_subjective",
         "frequency_use_category",
         "frequency_use",
         "phonological_neighbors_category",
@@ -6951,7 +7484,7 @@
         "grammatical_gender",
         "used_plural",
         "mass_noun",
-        "valence",
+        "valence_mean",
         "transitivity",
         "multi_word_phrase"
       ]
@@ -6967,7 +7500,7 @@
         "doi": "10.3758/s13428-014-0501-z"
       },
       "language": "spanish",
-      "nRows": 41,
+      "nRows": 185,
       "flags": [
         "concrete",
         "familiar",
@@ -7080,8 +7613,8 @@
       ],
       "rawColumns": [
         "word_french",
-        "translation_word_english",
-        "translation_word_german",
+        "translate_word_english",
+        "translate_word_german",
         "pos",
         "length",
         "syllables",
@@ -7152,6 +7685,7 @@
         "word_turkish",
         "translate_word_english",
         "word_turkish_modal",
+        "name_agreement_h",
         "name_agreement_proportion",
         "image_agreement_mean",
         "image_agreement_sd",
@@ -7163,8 +7697,7 @@
         "visual_complexity_sd",
         "syllables",
         "length",
-        "frequency",
-        "frequency_1"
+        "frequency"
       ]
     },
     {
@@ -7234,8 +7767,8 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-013-0426-y"
       },
-      "language": "german, english",
-      "nRows": 1034,
+      "language": "german",
+      "nRows": 1003,
       "flags": [
         "arousal",
         "dominate",
@@ -7247,12 +7780,11 @@
         "valence"
       ],
       "wordColumns": [
-        "word_german",
-        "word_english"
+        "word_german"
       ],
       "rawColumns": [
         "word_german",
-        "word_english",
+        "translate_word_english",
         "id_number",
         "valence_mean",
         "valence_sd",
@@ -7513,7 +8045,7 @@
         "doi": "10.3758/s13428-013-0405-3"
       },
       "language": "italian",
-      "nRows": 1127,
+      "nRows": 1121,
       "flags": [
         "arousal",
         "concrete",
@@ -7724,6 +8256,32 @@
       ]
     },
     {
+      "bibtex": "Fitzpatrick2013",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Tess Fitzpatrick, David Playfoot, Alison Wray, Margaret J. Wright",
+        "year": 2013,
+        "title": "Establishing the reliability of word association data for investigating individual and group differences",
+        "journal": "Applied Linguistics",
+        "doi": "10.1093/applin/amt020"
+      },
+      "language": "english_cue, english_response",
+      "nRows": 1787,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "association_n_age16",
+        "association_n_age65"
+      ]
+    },
+    {
       "bibtex": "Marques2004",
       "parentBibtex": null,
       "citation": {
@@ -7733,16 +8291,16 @@
         "journal": "Laboratório de Psicologia",
         "doi": "10.14417/lp.774"
       },
-      "language": "spanish",
+      "language": "portuguese",
       "nRows": 459,
       "flags": [
         "familiar"
       ],
       "wordColumns": [
-        "word_spanish"
+        "word_portuguese"
       ],
       "rawColumns": [
-        "word_spanish",
+        "word_portuguese",
         "familiar_mean_reference",
         "familiar_mean_meaning"
       ]
@@ -8029,7 +8587,7 @@
         "doi": "10.3758/s13428-012-0263-4"
       },
       "language": "italian",
-      "nRows": 160,
+      "nRows": 120,
       "flags": [
         "category",
         "dist",
@@ -8300,7 +8858,7 @@
         "doi": "10.3758/s13428-012-0210-4"
       },
       "language": "english",
-      "nRows": 31318,
+      "nRows": 31124,
       "flags": [
         "aoa",
         "freq"
@@ -8329,7 +8887,7 @@
         "doi": "10.1371/journal.pone.0037527"
       },
       "language": "spanish",
-      "nRows": 367,
+      "nRows": 362,
       "flags": [
         "aoa",
         "category",
@@ -8453,6 +9011,7 @@
       "language": "english",
       "nRows": 3000,
       "flags": [
+        "imagine",
         "rt"
       ],
       "wordColumns": [
@@ -8462,8 +9021,8 @@
         "word_english",
         "mean_rt",
         "rt_sd",
-        "mean_rating",
-        "sd_rating"
+        "imagine_mean",
+        "imagine_sd"
       ]
     },
     {
@@ -8517,7 +9076,7 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/s13428-011-0131-7"
       },
-      "language": "spanish",
+      "language": "portuguese",
       "nRows": 167,
       "flags": [
         "arousal",
@@ -8525,11 +9084,11 @@
         "valence"
       ],
       "wordColumns": [
-        "word_spanish"
+        "word_portuguese"
       ],
       "rawColumns": [
         "translate_word_english",
-        "word_spanish",
+        "word_portuguese",
         "valence_mean",
         "valence_sd",
         "valence_mean_women",
@@ -8855,35 +9414,6 @@
         "cosine",
         "word_italian_1",
         "word_italian_2"
-      ]
-    },
-    {
-      "bibtex": "Khanna2011_1",
-      "parentBibtex": "Khanna2011",
-      "citation": {
-        "author": "Maya M. Khanna, Michael J. Cortese",
-        "year": 2011,
-        "title": "Age of acquisition estimates for 1,208 ambiguous and polysemous words",
-        "journal": "Behavior Research Methods",
-        "doi": "10.3758/s13428-010-0027-y"
-      },
-      "language": "english",
-      "nRows": 3460,
-      "flags": [
-        "aoa",
-        "rt"
-      ],
-      "wordColumns": [
-        "word_english"
-      ],
-      "rawColumns": [
-        "item_number",
-        "word_english",
-        "definition_phrase",
-        "aoa_mean",
-        "rt_mean",
-        "rt_sd",
-        "item_zscore"
       ]
     },
     {
@@ -9622,23 +10152,24 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/brm.42.1.109"
       },
-      "language": "french",
-      "nRows": 3600,
+      "language": "spanish",
+      "nRows": 330,
       "flags": [
+        "familiar",
         "freq",
-        "imagine"
+        "letters"
       ],
       "wordColumns": [
-        "word_french"
+        "word_spanish"
       ],
       "rawColumns": [
-        "word_french",
+        "word_spanish",
+        "compound_type",
         "frequency_mean",
         "frequency_sd",
-        "frequency_stresiduals",
-        "imagine_mean",
-        "imagine_sd",
-        "imagine_stresiduals"
+        "length",
+        "frequency_lexesp",
+        "familiar_lexesp"
       ]
     },
     {
@@ -9692,7 +10223,7 @@
         "doi": "10.3758/brm.41.2.584"
       },
       "language": "greek",
-      "nRows": 268,
+      "nRows": 260,
       "flags": [
         "aoa",
         "category",
@@ -9872,10 +10403,10 @@
       "flags": [
         "category",
         "concrete",
-        "emotion",
         "familiar",
         "imagine",
-        "meaning"
+        "meaning",
+        "valence"
       ],
       "wordColumns": [
         "word_english"
@@ -9895,8 +10426,8 @@
         "familiar_sd",
         "no_attr",
         "no_asd",
-        "pleasant_mean",
-        "pleasant_sd"
+        "valence_mean",
+        "valence_sd"
       ]
     },
     {
@@ -10038,7 +10569,7 @@
         "doi": "10.3758/brm.40.4.1088"
       },
       "language": "german",
-      "nRows": 202,
+      "nRows": 200,
       "flags": [
         "arousal",
         "freq",
@@ -10230,6 +10761,50 @@
       ]
     },
     {
+      "bibtex": "DeDeyne2008",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Simon De Deyne, Steven Verheyen, Eef Ameel, Wolf Vanpaemel, Matthew J. Dry, Wouter Voorspoels, Gert Storms",
+        "year": 2008,
+        "title": "Exemplar by feature applicability matrices and other Dutch normative data for semantic concepts",
+        "journal": "Behavior Research Methods",
+        "doi": "10.3758/brm.40.4.1030"
+      },
+      "language": "dutch",
+      "nRows": 423,
+      "flags": [
+        "aoa",
+        "category",
+        "familiar",
+        "imagine",
+        "typical"
+      ],
+      "wordColumns": [
+        "word_dutch"
+      ],
+      "rawColumns": [
+        "word_dutch",
+        "translate_word_english",
+        "familiar_mean",
+        "familiar_sd",
+        "familiar_n",
+        "category",
+        "goodness_mean",
+        "goodness_sd",
+        "goodness_n",
+        "typicality_mean",
+        "typicality_sd",
+        "typicality_n",
+        "dont_know",
+        "n_know_item",
+        "imagine_mean",
+        "imagine_sd",
+        "log(lemmafreq)",
+        "aoa_mean",
+        "percent_known"
+      ]
+    },
+    {
       "bibtex": "Cannard2008",
       "parentBibtex": null,
       "citation": {
@@ -10239,25 +10814,24 @@
         "journal": "Behavior Research Methods",
         "doi": "10.3758/brm.40.4.1055"
       },
-      "language": "french, english",
+      "language": "french",
       "nRows": 145,
       "flags": [
         "aoa"
       ],
       "wordColumns": [
-        "word_french",
-        "word_english"
+        "word_french"
       ],
       "rawColumns": [
         "word_french",
-        "word_english",
+        "translate_word_english",
         "aoa_mean",
         "aoa_mean_chalard2003",
-        "aoa_mean_pind2000",
-        "aoa_mean_morrison1997",
-        "aoa_mean_barbarotto2005",
-        "aoa_mean_perez2005",
-        "aoa_mean_alvarez2007"
+        "comparison_aoa_mean_icelandic_pind2000",
+        "comparison_aoa_mean_english_morrison1997",
+        "comparison_aoa_mean_italian_barbarotto2005",
+        "comparison_aoa_mean_spanish_perez2005",
+        "comparison_aoa_mean_spanish_alvarez2007"
       ]
     },
     {
@@ -10308,50 +10882,6 @@
         "arousal_sd",
         "imagine_mean",
         "imagine_sd"
-      ]
-    },
-    {
-      "bibtex": "DeDeyne2008",
-      "parentBibtex": null,
-      "citation": {
-        "author": "Simon De Deyne, Gert Storms",
-        "year": 2008,
-        "title": "Word associations: Norms for 1,424 Dutch words in a continuous task",
-        "journal": "Behavior Research Methods",
-        "doi": "10.3758/brm.40.1.198"
-      },
-      "language": "dutch",
-      "nRows": 668,
-      "flags": [
-        "aoa",
-        "category",
-        "familiar",
-        "imagine",
-        "typical"
-      ],
-      "wordColumns": [
-        "word_dutch"
-      ],
-      "rawColumns": [
-        "word_dutch",
-        "translate_word_english",
-        "familiar_mean",
-        "familiar_sd",
-        "familiar_n",
-        "category",
-        "goodness_mean",
-        "goodness_sd",
-        "goodness_n",
-        "typicality_mean",
-        "typicality_sd",
-        "typicality_n",
-        "dont_know",
-        "n_know_item",
-        "imagine_mean",
-        "imagine_sd",
-        "log(lemmafreq)",
-        "aoa_mean",
-        "percent_known"
       ]
     },
     {
@@ -10680,7 +11210,7 @@
       ],
       "rawColumns": [
         "word_english",
-        "translation_spanish",
+        "translate_spanish",
         "word_frequency_per_million",
         "word_length",
         "word_class",
@@ -10689,14 +11219,14 @@
         "word_familiar_mean",
         "word_imagine_mean",
         "word_translations_n",
-        "translation_frequency_per_million",
-        "translation_length",
-        "translation_class",
-        "translation_probability",
-        "translation_aoa_mean",
-        "translation_concrete_mean",
-        "translation_familiar_mean",
-        "translation_imagine_mean",
+        "translate_frequency_per_million",
+        "translate_length",
+        "translate_class",
+        "translate_probability",
+        "translate_aoa_mean",
+        "translate_concrete_mean",
+        "translate_familiar_mean",
+        "translate_imagine_mean",
         "cognate_rating"
       ]
     },
@@ -10792,7 +11322,7 @@
       ],
       "rawColumns": [
         "word_spanish",
-        "translation_english",
+        "translate_english",
         "word_frequency_per_million",
         "word_length",
         "word_class",
@@ -10801,14 +11331,14 @@
         "word_imagine_mean",
         "word_concrete_mean",
         "word_translations_n",
-        "translation_frequency_per_million",
-        "translation_length",
-        "translation_class",
-        "translation_aoa_mean",
-        "translation_concrete_mean",
-        "translation_familiar_mean",
-        "translation_imagine_mean",
-        "translation_probability",
+        "translate_frequency_per_million",
+        "translate_length",
+        "translate_class",
+        "translate_aoa_mean",
+        "translate_concrete_mean",
+        "translate_familiar_mean",
+        "translate_imagine_mean",
+        "translate_probability",
         "cognate_rating"
       ]
     },
@@ -11109,7 +11639,7 @@
         "doi": "10.3758/bf03192731"
       },
       "language": "english",
-      "nRows": 889,
+      "nRows": 888,
       "flags": [
         "aoa",
         "category",
@@ -11178,7 +11708,7 @@
         "equivalence",
         "word_english",
         "culture",
-        "age",
+        "age_group",
         "n",
         "familiar_mean",
         "familiar_sd",
@@ -11321,6 +11851,36 @@
         "gender_ladenness_mean",
         "familiar_mean_replication",
         "imagine_mean_replication"
+      ]
+    },
+    {
+      "bibtex": "White2004",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Katherine K. White, Lise Abrams",
+        "year": 2004,
+        "title": "Free associations and dominance ratings of homophones for young and older adults",
+        "journal": "Behavior Research Methods, Instruments, & Computers",
+        "doi": "10.3758/bf03195589"
+      },
+      "language": "english_cue, english_response",
+      "nRows": 1048,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "association_total_young",
+        "association_percent_young",
+        "association_n_young",
+        "association_total_old",
+        "association_percent_old",
+        "association_n_old"
       ]
     },
     {
@@ -11609,7 +12169,7 @@
         "doi": "10.5334/pb.1009"
       },
       "language": "dutch",
-      "nRows": 1019730,
+      "nRows": 2333,
       "flags": [
         "aoa"
       ],
@@ -12067,7 +12627,7 @@
         "doi": "10.5334/pb.958"
       },
       "language": "dutch",
-      "nRows": 1020213,
+      "nRows": 2816,
       "flags": [
         "aoa"
       ],
@@ -12105,22 +12665,22 @@
         "translate_word_english",
         "familiar_mean",
         "familiar_mean_italian",
-        "familiar_mean_american",
-        "familiar_mean_french",
-        "familiar_mean_spansih",
+        "comparison_familiar_mean_american",
+        "comparison_familiar_mean_french",
+        "comparison_familiar_mean_spanish",
         "aoa_mean",
         "aoa_mean_italian",
-        "aoa_mean_american",
-        "aoa_mean_french",
+        "comparison_aoa_mean_american",
+        "comparison_aoa_mean_french",
         "h",
         "h_italian",
-        "h_american",
-        "h_french",
-        "h_spanish",
+        "comparison_h_american",
+        "comparison_h_french",
+        "comparison_h_spanish",
         "frequency",
-        "frequency_american",
-        "frequency_french",
-        "frequency_spanish"
+        "comparison_frequency_american",
+        "comparison_frequency_french",
+        "comparison_frequency_spanish"
       ]
     },
     {
@@ -12179,7 +12739,7 @@
         "journal": "Behavior Research Methods, Instruments, & Computers",
         "doi": "10.3758/bf03200732"
       },
-      "language": "spanish",
+      "language": "french",
       "nRows": 400,
       "flags": [
         "aoa",
@@ -12190,12 +12750,12 @@
         "nameagree"
       ],
       "wordColumns": [
-        "word_spanish",
-        "word_spanish_modal"
+        "word_french",
+        "word_french_modal"
       ],
       "rawColumns": [
-        "word_spanish",
-        "word_spanish_modal",
+        "word_french",
+        "word_french_modal",
         "translate_word_english",
         "name_agreement_h",
         "name_agreement_p",
@@ -12349,7 +12909,7 @@
         "journal": "Behavior Research Methods, Instruments, & Computers",
         "doi": "10.3758/bf03200741"
       },
-      "language": "spanish, english",
+      "language": "spanish",
       "nRows": 140,
       "flags": [
         "aoa",
@@ -12362,12 +12922,11 @@
         "syllables"
       ],
       "wordColumns": [
-        "word_spanish",
-        "word_english"
+        "word_spanish"
       ],
       "rawColumns": [
         "word_spanish",
-        "word_english",
+        "translate_word_english",
         "rt_mean",
         "proportion_error",
         "phonemes",
@@ -12431,7 +12990,7 @@
         "journal": "The Quarterly Journal of Experimental Psychology Section A",
         "doi": "10.1080/027249897392017"
       },
-      "language": "",
+      "language": "english",
       "nRows": 297,
       "flags": [
         "aoa",
@@ -12444,9 +13003,11 @@
         "syllables",
         "visualcomp"
       ],
-      "wordColumns": [],
+      "wordColumns": [
+        "word_english"
+      ],
       "rawColumns": [
-        "name",
+        "word_english",
         "aoa_objective_lr_months",
         "aoa_objective_75_months",
         "aoa_rated_scale",
@@ -12472,7 +13033,7 @@
         "doi": "10.3758/bf03204829"
       },
       "language": "english",
-      "nRows": 150000,
+      "nRows": 150837,
       "flags": [
         "aoa",
         "concrete",
@@ -12890,24 +13451,49 @@
       "language": "english",
       "nRows": 36,
       "flags": [
-        "emotion",
         "freq",
-        "imagine"
+        "imagine",
+        "valence"
       ],
       "wordColumns": [
         "word_english"
       ],
       "rawColumns": [
         "word_english",
-        "pleasant_mean_male",
-        "pleasant_mean_female",
-        "pleasant_mean",
+        "valence_mean_male",
+        "valence_mean_female",
+        "valence_mean",
         "imagine_mean_male",
         "imagine_mean_female",
         "imagine_mean",
         "frequency_mean_male",
         "frequency_mean_female",
         "frequency_mean"
+      ]
+    },
+    {
+      "bibtex": "Goldfarb1984",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Robert Goldfarb, Harvey Halpern",
+        "year": 1984,
+        "title": "Word association responses in normal adult subjects",
+        "journal": "Journal of Psycholinguistic Research",
+        "doi": "10.1007/bf01067901"
+      },
+      "language": "english_cue, english_response",
+      "nRows": 411,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "association_n"
       ]
     },
     {
@@ -12934,7 +13520,7 @@
       ],
       "rawColumns": [
         "word_english",
-        "imagne_mean",
+        "imagine_mean",
         "imagine_sd",
         "concrete_mean",
         "concrete_sd",
@@ -13387,49 +13973,6 @@
       ]
     },
     {
-      "bibtex": "Russell1970",
-      "parentBibtex": null,
-      "citation": {
-        "author": "Wallace A. Russell",
-        "year": 1970,
-        "title": "THE COMPLETE GERMAN LANGUAGE NORMS FOR RESPONSES TO 100 WORDS FROM THE KENT-ROSANOFF WORD ASSOCIATION TEST11The work reported here was carried out during the writer's tenure as a Senior Research Scholar at the University of Wuerzburg under a United States Government Grant (Fulbright Act). Appreciation must be expressed for the cooperation given by Dr. W. Arnold, head of the Psychological Institute at Wuerzburg. The assistance of Oskar R. Meseck at all stages of data collection is also acknowledged, as is the invaluable aid of Drs. Erwin Roth, Klaus Foppa, and Ferdinand Merz, particularly pertaining to translation of English into German.",
-        "journal": "Norms of Word Association",
-        "doi": "10.1016/b978-0-12-563050-4.50006-6"
-      },
-      "language": "german, english",
-      "nRows": 7710,
-      "flags": [
-        "aoa",
-        "familiar",
-        "freq",
-        "phonemes",
-        "semantic",
-        "syllables",
-        "typical"
-      ],
-      "wordColumns": [
-        "word_german",
-        "word_english"
-      ],
-      "rawColumns": [
-        "word_german",
-        "word_english",
-        "semantic_category",
-        "exemplar_generation_n_20",
-        "exemplar_generation_prop",
-        "typicality_mean",
-        "typicality_sd",
-        "aoa_mean",
-        "aoa_sd",
-        "familiar_mean",
-        "familiar_sd",
-        "frequency",
-        "frequency_log",
-        "phonemes",
-        "syllables"
-      ]
-    },
-    {
       "bibtex": "Brown1969",
       "parentBibtex": null,
       "citation": {
@@ -13444,7 +13987,8 @@
       "flags": [
         "assoc",
         "concrete",
-        "emotion"
+        "emotion",
+        "valence"
       ],
       "wordColumns": [
         "word_english"
@@ -13452,7 +13996,7 @@
       "rawColumns": [
         "word_english",
         "goodness_mean",
-        "pleasant_mean",
+        "valence_mean",
         "emotionality_mean",
         "concrete_mean",
         "associative_difficulty_mean"
@@ -13504,8 +14048,8 @@
       "nRows": 101,
       "flags": [
         "assoc",
-        "emotion",
-        "freq"
+        "freq",
+        "valence"
       ],
       "wordColumns": [
         "word_english"
@@ -13515,8 +14059,8 @@
         "frequency_lorge",
         "association_women_mean",
         "association_men_mean",
-        "pleasant_women_mean",
-        "pleasant_men_mean"
+        "valence_mean_women",
+        "valence_mean_men"
       ]
     },
     {
@@ -13571,8 +14115,47 @@
         "potency_dimension",
         "polarization_distance",
         "n_affiliation",
-        "n_achievement",
-        "V9"
+        "n_achievement"
+      ]
+    },
+    {
+      "bibtex": "Palermo1964",
+      "parentBibtex": null,
+      "citation": {
+        "author": "David S. Palermo, James J. Jenkins",
+        "year": 1964,
+        "title": "Word association norms: grade school through college",
+        "journal": "University of Minnesota Press",
+        "doi": null
+      },
+      "language": "english_cue, english_response",
+      "nRows": 16988,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "association_n_grade4_male",
+        "association_n_grade4_female",
+        "association_n_grade5_male",
+        "association_n_grade5_female",
+        "association_n_grade6_male",
+        "association_n_grade6_female",
+        "association_n_grade7_male",
+        "association_n_grade7_female",
+        "association_n_grade8_male",
+        "association_n_grade8_female",
+        "association_n_grade10_male",
+        "association_n_grade10_female",
+        "association_n_grade12_male",
+        "association_n_grade12_female",
+        "association_n_college_male",
+        "association_n_college_female"
       ]
     },
     {
@@ -13615,6 +14198,57 @@
         "usual_unusual_mean",
         "beautiful_ugly_mean",
         "slow_fast_mean"
+      ]
+    },
+    {
+      "bibtex": "Russell1954",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Wallace A. Russell, James J. Jenkins",
+        "year": 1954,
+        "title": "The complete Minnesota norms for responses to 100 words from the Kent-Rosanoff word association test",
+        "journal": "Technical Report No. 11, University of Minnesota",
+        "doi": "10.1016/c2013-0-11324-4"
+      },
+      "language": "english_cue, english_response",
+      "nRows": 4517,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "association_n"
+      ]
+    },
+    {
+      "bibtex": "Kent1910",
+      "parentBibtex": null,
+      "citation": {
+        "author": "Grace Helen Kent, A. J. Rosanoff",
+        "year": 1910,
+        "title": "A study of association in insanity",
+        "journal": "American Journal of Psychiatry",
+        "doi": "10.1176/ajp.67.1.37"
+      },
+      "language": "english_cue, english_response",
+      "nRows": 14596,
+      "flags": [
+        "assoc"
+      ],
+      "wordColumns": [
+        "word_english_cue",
+        "word_english_response"
+      ],
+      "rawColumns": [
+        "word_english_cue",
+        "word_english_response",
+        "cue_order",
+        "association_n"
       ]
     },
     {
@@ -13704,7 +14338,7 @@
         "journal": null,
         "doi": "10.17605/osf.io/npj4u"
       },
-      "language": "english, thai, thai_ipa",
+      "language": "thai, thai_ipa",
       "nRows": 629,
       "flags": [
         "aoa",
@@ -13716,13 +14350,12 @@
         "syllables"
       ],
       "wordColumns": [
-        "word_english",
         "word_thai",
         "word_thai_ipa"
       ],
       "rawColumns": [
         "item_id",
-        "word_english",
+        "translate_word_english",
         "word_thai",
         "word_thai_ipa",
         "concrete_category",
@@ -13856,210 +14489,6 @@
         "word_portuguese",
         "imagine_mean",
         "concrete_mean"
-      ]
-    },
-    {
-      "bibtex": "Popovic2026_pseudowords",
-      "parentBibtex": "Popovic2026_words",
-      "citation": {
-        "author": "",
-        "year": null,
-        "title": "",
-        "journal": null,
-        "doi": "10.23668/psycharchives.21378"
-      },
-      "language": "pseudoword",
-      "nRows": 4200,
-      "flags": [
-        "accuracy",
-        "rt"
-      ],
-      "wordColumns": [
-        "word_pseudoword"
-      ],
-      "rawColumns": [
-        "word_pseudoword",
-        "accuracy_mean",
-        "accuracy_n",
-        "rt_mean",
-        "rt_n"
-      ]
-    },
-    {
-      "bibtex": "Popovic2026_words",
-      "parentBibtex": null,
-      "citation": {
-        "author": "",
-        "year": null,
-        "title": "",
-        "journal": null,
-        "doi": "10.23668/psycharchives.21378"
-      },
-      "language": "serbian",
-      "nRows": 2100,
-      "flags": [
-        "accuracy",
-        "aoa",
-        "arousal",
-        "concrete",
-        "context",
-        "familiar",
-        "freq",
-        "imagine",
-        "letters",
-        "modality",
-        "rt",
-        "sensory",
-        "valence",
-        "visualcomp"
-      ],
-      "wordColumns": [
-        "word_serbian"
-      ],
-      "rawColumns": [
-        "list_order",
-        "translate_word_english",
-        "word_serbian",
-        "frequency_per_million",
-        "frequency_log",
-        "length",
-        "imagine_mean",
-        "context_availability_mean",
-        "valence_mean",
-        "familiar_mean",
-        "concrete_mean",
-        "concrete_category",
-        "concrete_category_three",
-        "arousal_mean",
-        "aoa_mean",
-        "visual_strength_mean_possible",
-        "auditory_strength_mean_possible",
-        "gustatory_strength_mean_possible",
-        "olfactory_strength_mean_possible",
-        "tactile_strength_mean_possible",
-        "dominant_modality_possible",
-        "dominant_modality_numeric_possible",
-        "visual_category_possible",
-        "auditory_category_possible",
-        "gustatory_category_possible",
-        "olfactory_category_possible",
-        "tactile_category_possible",
-        "number_of_modalities_possible",
-        "visual_exclusivity_proportion_possible",
-        "auditory_exclusivity_proportion_possible",
-        "gustatory_exclusivity_proportion_possible",
-        "olfactory_exclusivity_proportion_possible",
-        "tactile_exclusivity_proportion_possible",
-        "visual_exclusivity_percent_possible",
-        "auditory_exclusivity_percent_possible",
-        "gustatory_exclusivity_percent_possible",
-        "olfactory_exclusivity_percent_possible",
-        "tactile_exclusivity_percent_possible",
-        "entropy_2_possible",
-        "entropy_4_possible",
-        "modality_exclusivity_proportion_possible",
-        "modality_exclusivity_possible",
-        "perceptual_strength_sum_possible",
-        "perceptual_strength_max_possible",
-        "vector_length_possible",
-        "minkowski_3_possible",
-        "minkowski_4_possible",
-        "minkowski_5_possible",
-        "minkowski_6_possible",
-        "minkowski_7_possible",
-        "minkowski_8_possible",
-        "minkowski_9_possible",
-        "minkowski_10_possible",
-        "modality_rating_mean_possible",
-        "visual_strength_mean_real",
-        "auditory_strength_mean_real",
-        "gustatory_strength_mean_real",
-        "olfactory_strength_mean_real",
-        "tactile_strength_mean_real",
-        "dominant_modality_real",
-        "dominant_modality_numeric_real",
-        "visual_category_real",
-        "auditory_category_real",
-        "gustatory_category_real",
-        "olfactory_category_real",
-        "tactile_category_real",
-        "number_of_modalities_real",
-        "visual_exclusivity_proportion_real",
-        "auditory_exclusivity_proportion_real",
-        "gustatory_exclusivity_proportion_real",
-        "olfactory_exclusivity_proportion_real",
-        "tactile_exclusivity_proportion_real",
-        "visual_exclusivity_percent_real",
-        "auditory_exclusivity_percent_real",
-        "gustatory_exclusivity_percent_real",
-        "olfactory_exclusivity_percent_real",
-        "tactile_exclusivity_percent_real",
-        "entropy_2_real",
-        "entropy_4_real",
-        "modality_exclusivity_proportion_real",
-        "modality_exclusivity_real",
-        "perceptual_strength_sum_real",
-        "modality_rating_mean_real",
-        "perceptual_strength_max_real",
-        "vector_length_real",
-        "minkowski_3_real",
-        "minkowski_4_real",
-        "minkowski_5_real",
-        "minkowski_6_real",
-        "minkowski_7_real",
-        "minkowski_8_real",
-        "minkowski_9_real",
-        "minkowski_10_real",
-        "accuracy_mean",
-        "accuracy_n",
-        "rt_mean",
-        "rt_n"
-      ]
-    },
-    {
-      "bibtex": "Valueva2025",
-      "parentBibtex": null,
-      "citation": {
-        "author": "",
-        "year": null,
-        "title": "",
-        "journal": null,
-        "doi": null
-      },
-      "language": "russian",
-      "nRows": 30849,
-      "flags": [
-        "aoa",
-        "concrete",
-        "familiar",
-        "freq",
-        "imagine",
-        "pos"
-      ],
-      "wordColumns": [
-        "word_russian"
-      ],
-      "rawColumns": [
-        "word_russian",
-        "pos",
-        "translate_word_english",
-        "n",
-        "valid_n",
-        "percent_known",
-        "aoa_mean",
-        "aoa_sd",
-        "frequency",
-        "frequency_zipf",
-        "concrete_mean_grigoriev2022",
-        "concrete_soloviev2022_1000",
-        "concrete_mean_soloviev2022_500",
-        "imagine_mean_grigoriev2009",
-        "imagine_mean_tsaparina2011",
-        "imagine_mean_pashneva2014",
-        "imagine_mean_akinina2014",
-        "familiar_mean_tsaparina2011",
-        "familiar_mean_grigoriev2010",
-        "familiar_mean_pashneva2014"
       ]
     }
   ]

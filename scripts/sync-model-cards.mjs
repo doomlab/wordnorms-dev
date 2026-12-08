@@ -20,6 +20,8 @@ const __dirname = dirname(fileURLToPath(import.meta.url))
 const OUT_DIR = join(__dirname, "..", "data", "model-cards")
 const GITHUB_CONTENTS_URL =
   "https://api.github.com/repos/SemanticPriming/semanticprimeR/contents/inst/extdata/model_cards"
+const GITHUB_RELEASES_URL =
+  "https://api.github.com/repos/SemanticPriming/semanticprimeR/releases"
 
 function githubHeaders() {
   const h = { "User-Agent": "wordnorms-sync", Accept: "application/vnd.github.v3+json" }
@@ -34,6 +36,15 @@ function parseFlags(flags) {
     .map(([k]) => k)
 }
 
+// Newest "data-*" release, matching how semanticprimeR's import_lab() picks one
+async function latestDataRelease() {
+  const res = await fetch(GITHUB_RELEASES_URL, { headers: githubHeaders() })
+  if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`)
+  const release = (await res.json()).find((r) => r.tag_name.startsWith("data-"))
+  if (!release) throw new Error("No data-* release found")
+  return release.tag_name
+}
+
 async function main() {
   await mkdir(OUT_DIR, { recursive: true })
 
@@ -46,6 +57,9 @@ async function main() {
     (f) => f.type === "file" && (f.name.endsWith(".yaml") || f.name.endsWith(".yml"))
   )
   console.log(`Found ${yamlFiles.length} YAML files`)
+
+  const dataRelease = await latestDataRelease()
+  console.log(`Latest data release: ${dataRelease}`)
 
   const cards = []
   let saved = 0
@@ -108,7 +122,7 @@ async function main() {
   // Write parsed data
   await writeFile(
     join(OUT_DIR, "_data.json"),
-    JSON.stringify({ syncedAt: new Date().toISOString(), cards }, null, 2),
+    JSON.stringify({ syncedAt: new Date().toISOString(), dataRelease, cards }, null, 2),
     "utf8"
   )
 

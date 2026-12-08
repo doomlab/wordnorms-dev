@@ -19,7 +19,7 @@ export type Card = {
   rawColumns: string[]
 }
 
-type DataFile = { syncedAt: string; cards: Card[] }
+type DataFile = { syncedAt: string; dataRelease: string; cards: Card[] }
 
 export const FLAG_LABELS: Record<string, string> = {
   accuracy: "Accuracy",

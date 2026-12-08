@@ -4,6 +4,7 @@ import { DatasetFilters } from "../components/DatasetFilters"
 import { SavedSearchBar } from "../components/SavedSearchBar"
 import { DatasetFavoriteButton } from "../components/DatasetFavoriteButton"
 import { SuggestDatasetButton } from "../components/SuggestDatasetButton"
+import { datasetCsvUrl } from "../data/datasets"
 import { getBlitzContext } from "../blitz-server"
 import {
   loadDatasetData,
@@ -214,7 +215,7 @@ export default async function DatasetsPage({
                         </a>
                       )}
                       <a
-                        href={`https://github.com/SemanticPriming/semanticprimeR/releases/download/v0.0.1/${card.bibtex}.csv`}
+                        href={datasetCsvUrl(card.bibtex, data.dataRelease)}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-outline btn-sm"
