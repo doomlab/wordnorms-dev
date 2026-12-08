@@ -19,5 +19,5 @@ export default resolver.pipe(resolver.zod(SignupInput), async ({ email, password
 
   await ResendMsg(createSignUpMsg(email)).catch(() => {})
 
-  return { userId: ctx.session.userId, ...user }
+  return { userId: ctx.session.userId }
 })

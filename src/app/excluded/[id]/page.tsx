@@ -8,7 +8,7 @@ import db from "db"
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  const paper = await db.paper.findUnique({ where: { id: Number(id) }, select: { title: true } })
+  const paper = await db.paper.findUnique({ where: { id: Number(id) || 0 }, select: { title: true } })
   return { title: paper ? `${paper.title} – WordNorms` : "Excluded Paper – WordNorms" }
 }
 
@@ -25,7 +25,7 @@ export default async function ExcludedDetailPage({
   const userId = ctx.session.userId as number | undefined
 
   const paper = await db.paper.findUnique({
-    where: { id: Number(id), status: "EXCLUDED" },
+    where: { id: Number(id) || 0, status: "EXCLUDED" },
     include: { reviewedBy: { select: { name: true } } },
   })
 

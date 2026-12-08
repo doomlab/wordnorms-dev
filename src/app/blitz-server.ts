@@ -13,7 +13,8 @@ const { api, getBlitzContext, useAuthenticatedBlitzContext, invoke, withBlitzAut
         storage: PrismaStorage(db),
         isAuthorized: simpleRolesIsAuthorized,
       }),
-      RpcServerPlugin({}),
+      // Request inputs and results hold password hashes, tokens and API keys: keep them out of logs
+      RpcServerPlugin({ logging: { verbose: false } }),
     ],
     logger: BlitzLogger({}),
   })

@@ -114,6 +114,24 @@ Cron definitions live in `cronJobs/cron.txt`. Install on the server with `cronta
 | 1st of month, 3am | `pipeline/predict.py` | Score and classify fetched papers |
 | Every Monday, 8am | `scripts/weekly-admin-summary.mjs` | Send weekly admin digest email |
 
+## Deploying
+
+On the production server, after pushing to `main`:
+
+```bash
+cd ~/wordnorms-development
+git status        # check for server-side edits before pulling
+# discard the server's own synced copies so the pull doesn't conflict
+git checkout -- data/model-cards/_data.json data/model-cards/_manifest.json
+git pull
+npm install
+# back up the database first if there are new migrations
+npx dotenv -e .env.local -- npm run migrate:prod
+npm run build
+pm2 restart wordnorms
+pm2 logs wordnorms --lines 50
+```
+
 ## Maintenance mode
 
 Maintenance mode redirects all visitors to a maintenance page. It is controlled from the admin panel and applies globally to all visitors.

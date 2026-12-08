@@ -12,7 +12,7 @@ export default async function SuggestEditPage({ params }: { params: Promise<{ id
   if (!userId) redirect(`/login?next=/norms/${id}/suggest-edit`)
 
   const paper = await db.paper.findUnique({
-    where: { id: Number(id), status: "ACCEPTED" },
+    where: { id: Number(id) || 0, status: "ACCEPTED" },
     include: {
       extraction: { include: { verifiedBy: { select: { name: true } } } },
     },

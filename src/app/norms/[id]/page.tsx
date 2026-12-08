@@ -63,7 +63,7 @@ const capFirst = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params
-  const paper = await db.paper.findUnique({ where: { id: Number(id) }, select: { title: true } })
+  const paper = await db.paper.findUnique({ where: { id: Number(id) || 0 }, select: { title: true } })
   return { title: paper ? `${paper.title} – WordNorms` : "Norm Set – WordNorms" }
 }
 
@@ -81,7 +81,7 @@ export default async function NormDetailPage({
   const role = ctx.session.role
 
   const paper = await db.paper.findUnique({
-    where: { id: Number(id), status: "ACCEPTED" },
+    where: { id: Number(id) || 0, status: "ACCEPTED" },
     include: {
       extraction: { include: { verifiedBy: { select: { name: true, points: true } } } },
       extractionEdits: {
